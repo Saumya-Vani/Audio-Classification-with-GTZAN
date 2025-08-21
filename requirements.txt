@@ -1,0 +1,40 @@
+# core
+python>=3.9
+numpy
+pandas
+
+# audio + feature extraction
+librosa
+scikeras       # for KerasClassifier wrapper
+kagglehub      # to download the GTZAN dataset
+scipy
+scikit-image   # for resize()
+
+# machine learning
+scikit-learn
+xgboost
+joblib
+
+# deep learning
+tensorflow>=2.17.0
+
+# plotting & utilities
+matplotlib
+seaborn
+tqdm
+
+# streamlit app and audio handling
+streamlit
+sounddevice
+wavio
+soundfile
+
+# plotting
+plotly
+
+# Spotify API and web requests
+requests
+
+# keras (separate import from tensorflow.keras)
+keras
+
